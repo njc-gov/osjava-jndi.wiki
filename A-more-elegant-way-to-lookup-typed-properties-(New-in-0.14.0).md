@@ -19,9 +19,9 @@ Context ctx = new InitialContext();
 final JNDIConfiguration jndiConf = new JNDIConfiguration(ctx);
 int myInt = jndiConf.getInt("...")
 </pre>
-So you can avoid to clutter your property files with Simple-JNDI specific type declarations.
+So you can avoid to clutter your property files with osjava-jndi specific type declarations.
 
-### There are some things to note to make Simple-JNDI and JNDIConfiguration cooperate with each other
+### There are some things to note to make osjava-jndi and JNDIConfiguration cooperate with each other
 
 With org.osjava.sj.delimiter set to "." (default) you have to set jndi.syntax.separator to "/".
 

@@ -1,1 +1,1 @@
-Welcome to the Simple-JNDI wiki!
+Welcome to the osjava-jndi wiki!

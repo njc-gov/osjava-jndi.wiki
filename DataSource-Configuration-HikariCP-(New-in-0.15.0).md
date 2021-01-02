@@ -1,4 +1,4 @@
-HikariCP comes with com.zaxxer.hikari.HikariJNDIFactory, so you can easily hook Hikari's DataSource creation into Simple-JNDI's object creation process. In jndi.properties set
+HikariCP comes with com.zaxxer.hikari.HikariJNDIFactory, so you can easily hook Hikari's DataSource creation into osjava-jndi's object creation process. In jndi.properties set
 
     java.naming.factory.object = com.zaxxer.hikari.HikariJNDIFactory
 
@@ -33,6 +33,6 @@ A more stable solution would be to replace HikariJNDIFactory with a subclass ret
 
     java.naming.factory.object = hikari.NullReturningHikariJNDIFactory:spi.objectfactories.DemoBeanFactory
 
-See https://github.com/h-thurow/Simple-JNDI/blob/master/src/test/java/hikari/NullReturningHikariJNDIFactory.java.
+See https://github.com/njc-gov/osjava-jndi/blob/master/src/test/java/hikari/NullReturningHikariJNDIFactory.java.
 
-**As of 0.21.0 there is a more convenient solution for this. See [Usage of 3rd party SPI ObjectFactory implementations (New in 0.21.0)](https://github.com/h-thurow/Simple-JNDI/wiki/Usage-of-3rd-party-SPI-ObjectFactory-implementations-(New-in-0.21.0)).**
+**As of 0.21.0 there is a more convenient solution for this. See [Usage of 3rd party SPI ObjectFactory implementations (New in 0.21.0)](https://github.com/njc-gov/osjava-jndi/wiki/Usage-of-3rd-party-SPI-ObjectFactory-implementations-(New-in-0.21.0)).**

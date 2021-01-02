@@ -20,7 +20,7 @@ properties.setProperty("org.osjava.sj.myBean2.inhabitants", "3754418");
 properties.setProperty("org.osjava.sj.myBean2.city", "Berlin");
 
 ```
-Also during initialization let Simple-JNDI create the contexts and the objects:
+Also during initialization let osjava-jndi create the contexts and the objects:
 ```
 InitialContext ctx = new InitialContext();
 JndiLoader loader = new JndiLoader(ctx.getEnvironment());
